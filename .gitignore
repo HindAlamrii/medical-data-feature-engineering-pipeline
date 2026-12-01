@@ -1,0 +1,18 @@
+# Private source data and processed health records
+data/
+outputs/
+processed/
+*.csv
+*.parquet
+*.xlsx
+*.joblib
+*.pkl
+.env
+.env.*
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
